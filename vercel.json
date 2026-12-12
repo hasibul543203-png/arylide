@@ -24,6 +24,50 @@
       "destination": "https://samir54.pythonanywhere.com/admin/$1"
     },
     {
+      "source": "/projects",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/meetings",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/videos",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/sectors",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/more",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/login",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/signup",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/my-meetings",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/book-meeting",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/project/:path*",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/sector/:path*",
+      "destination": "/index.html"
+    },
+    {
       "source": "/:path*",
       "destination": "/index.html"
     }
