@@ -1996,7 +1996,9 @@ button { cursor: pointer; }
   document.getElementById('saveVideos')?.addEventListener('click', async () => {
     const form = document.getElementById('videoAddForm');
     try {
-      await jsonPost('/admin/videos/save', { csrf: form.elements.csrf.value, videos: videoState });
+        const db = window.ARYLIDE_FIREBASE && window.ARYLIDE_FIREBASE.db;
+      if (db) { await db.collection('cms').doc('public').set({ videos: videoState }, { merge: true }); }
+      else { await jsonPost('/admin/videos/save', { csrf: form.elements.csrf.value, videos: videoState }); }
       localStorage.setItem('aryl_videos', JSON.stringify(videoState));
       showStatus('videoSaveStatus', 'âœ“ Video library saved successfully.');
     } catch (error) {
