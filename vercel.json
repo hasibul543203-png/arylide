@@ -8,16 +8,12 @@
       "destination": "https://samir54.pythonanywhere.com/api/$1"
     },
     {
-      "source": "/admin/login",
-      "destination": "https://samir54.pythonanywhere.com/admin/login"
-    },
-    {
       "source": "/admin",
-      "destination": "/admin.html"
+      "destination": "https://samir54.pythonanywhere.com/admin"
     },
     {
-      "source": "/admin/",
-      "destination": "/admin.html"
+      "source": "/admin/(.*)",
+      "destination": "https://samir54.pythonanywhere.com/admin/$1"
     },
     {
       "source": "/(.*)",
