@@ -25,51 +25,51 @@
     },
     {
       "source": "/projects",
-      "destination": "/index.html"
+      "destination": "/"
     },
     {
       "source": "/meetings",
-      "destination": "/index.html"
+      "destination": "/"
     },
     {
       "source": "/videos",
-      "destination": "/index.html"
+      "destination": "/"
     },
     {
       "source": "/sectors",
-      "destination": "/index.html"
+      "destination": "/"
     },
     {
       "source": "/more",
-      "destination": "/index.html"
+      "destination": "/"
     },
     {
       "source": "/login",
-      "destination": "/index.html"
+      "destination": "/"
     },
     {
       "source": "/signup",
-      "destination": "/index.html"
+      "destination": "/"
     },
     {
       "source": "/my-meetings",
-      "destination": "/index.html"
+      "destination": "/"
     },
     {
       "source": "/book-meeting",
-      "destination": "/index.html"
+      "destination": "/"
     },
     {
       "source": "/project/:path*",
-      "destination": "/index.html"
+      "destination": "/"
     },
     {
       "source": "/sector/:path*",
-      "destination": "/index.html"
+      "destination": "/"
     },
     {
       "source": "/:path*",
-      "destination": "/index.html"
+      "destination": "/"
     }
   ],
   "headers": [
