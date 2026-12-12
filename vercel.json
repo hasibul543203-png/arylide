@@ -24,7 +24,7 @@
       "destination": "https://samir54.pythonanywhere.com/admin/$1"
     },
     {
-      "source": "/(.*)",
+      "source": "/:path*",
       "destination": "/index.html"
     }
   ],
