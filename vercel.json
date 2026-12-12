@@ -16,6 +16,14 @@
       "destination": "https://samir54.pythonanywhere.com/admin/$1"
     },
     {
+      "source": "/panel",
+      "destination": "https://samir54.pythonanywhere.com/admin"
+    },
+    {
+      "source": "/panel/(.*)",
+      "destination": "https://samir54.pythonanywhere.com/admin/$1"
+    },
+    {
       "source": "/(.*)",
       "destination": "/index.html"
     }
